@@ -1,2 +1,1 @@
-# Classify the bundled Java source for GitHub Linguist.
-"Auto Engager" linguist-language=Java linguist-detectable=true
+*.java linguist-language=Java
